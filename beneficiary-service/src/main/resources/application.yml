@@ -1,5 +1,7 @@
 server:
   port: 8081
+  error:
+    include-message: always
 
 spring:
   application:
@@ -24,6 +26,10 @@ spring:
 axon:
   axonserver:
     servers: localhost:8124
+  serializer:
+    general: jackson
+    events: jackson
+    messages: jackson
 
 eureka:
   client:

@@ -11,7 +11,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.UUID;
-import java.util.concurrent.CompletableFuture;
 
 @RestController
 @RequestMapping("/commands")
@@ -21,16 +20,14 @@ public class BeneficiaryCommandController {
     private final CommandGateway commandGateway;
 
     @PostMapping("/beneficiaries")
-    public CompletableFuture<ResponseEntity<String>> create(@RequestBody BeneficiaryRequest request) {
+    public ResponseEntity<String> create(@RequestBody BeneficiaryRequest request) {
         String id = UUID.randomUUID().toString();
-        CreateBeneficiaryCommand command = CreateBeneficiaryCommand.builder()
-                .id(id)
-                .nom(request.getNom())
-                .prenom(request.getPrenom())
-                .rib(request.getRib())
-                .typePersonne(request.getTypePersonne())
-                .build();
-        return commandGateway.send(command)
-                .thenApply(result -> ResponseEntity.ok(id));
+        commandGateway.sendAndWait(new CreateBeneficiaryCommand(
+                id,
+                request.getNom(),
+                request.getPrenom(),
+                request.getRib(),
+                request.getTypePersonne()));
+        return ResponseEntity.ok(id);
     }
 }
