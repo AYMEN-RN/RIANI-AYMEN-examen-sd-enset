@@ -42,8 +42,8 @@ public class TransferProjection {
     }
 
     @QueryHandler
-    public List<Transfer> handle(GetAllTransfersQuery query) {
-        return repository.findAll();
+    public Transfer[] handle(GetAllTransfersQuery query) {
+        return repository.findAll().toArray(Transfer[]::new);
     }
 
     @QueryHandler

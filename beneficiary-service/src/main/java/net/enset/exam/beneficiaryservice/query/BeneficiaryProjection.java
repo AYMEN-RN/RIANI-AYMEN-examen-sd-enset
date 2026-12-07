@@ -31,8 +31,8 @@ public class BeneficiaryProjection {
     }
 
     @QueryHandler
-    public List<Beneficiary> handle(GetAllBeneficiariesQuery query) {
-        return repository.findAll();
+    public Beneficiary[] handle(GetAllBeneficiariesQuery query) {
+        return repository.findAll().toArray(Beneficiary[]::new);
     }
 
     @QueryHandler

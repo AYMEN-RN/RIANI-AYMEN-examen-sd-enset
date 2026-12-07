@@ -25,7 +25,8 @@ public class BeneficiaryQueryController {
     public CompletableFuture<List<Beneficiary>> getAll() {
         return queryGateway.query(
                 new GetAllBeneficiariesQuery(),
-                ResponseTypes.multipleInstancesOf(Beneficiary.class));
+                ResponseTypes.instanceOf(Beneficiary[].class))
+                .thenApply(java.util.Arrays::asList);
     }
 
     @GetMapping("/beneficiaries/{id}")

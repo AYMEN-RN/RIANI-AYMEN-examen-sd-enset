@@ -25,7 +25,8 @@ public class TransferQueryController {
     public CompletableFuture<List<Transfer>> getAll() {
         return queryGateway.query(
                 new GetAllTransfersQuery(),
-                ResponseTypes.multipleInstancesOf(Transfer.class));
+                ResponseTypes.instanceOf(Transfer[].class))
+                .thenApply(java.util.Arrays::asList);
     }
 
     @GetMapping("/transfers/{id}")
