@@ -1,0 +1,193 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-12-07T11:36:21.064+01:00  INFO 24856 --- [beneficiary-service] [           main] n.e.e.b.BeneficiaryServiceApplication    : Starting BeneficiaryServiceApplication v1.0.0 using Java 17.0.17 with PID 24856 (C:\Users\Aymen\Desktop\GLSID\S5\Microservices\RIANI-AYMEN-examen-sd-enset\beneficiary-service\target\beneficiary-service-1.0.0.jar started by Aymen in C:\Users\Aymen\Desktop\GLSID\S5\Microservices\RIANI-AYMEN-examen-sd-enset\beneficiary-service)
+2026-12-07T11:36:21.105+01:00  INFO 24856 --- [beneficiary-service] [           main] n.e.e.b.BeneficiaryServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T11:36:22.454+01:00  WARN 24856 --- [beneficiary-service] [           main] o.s.c.annotation.AnnotationTypeMapping   : Support for convention-based annotation attribute overrides is deprecated and will be removed in Spring Framework 6.2. Please annotate the following attributes in @org.axonframework.spring.stereotype.Aggregate with appropriate @AliasFor declarations: [type]
+2026-12-07T11:36:22.483+01:00  WARN 24856 --- [beneficiary-service] [           main] o.s.c.annotation.AnnotationTypeMapping   : Support for convention-based annotation attribute overrides is deprecated and will be removed in Spring Framework 6.2. Please annotate the following attributes in @org.axonframework.eventsourcing.EventSourcingHandler with appropriate @AliasFor declarations: [payloadType]
+2026-12-07T11:36:22.496+01:00  WARN 24856 --- [beneficiary-service] [           main] o.s.c.annotation.AnnotationTypeMapping   : Support for convention-based annotation attribute overrides is deprecated and will be removed in Spring Framework 6.2. Please annotate the following attributes in @org.axonframework.eventsourcing.EventSourcingHandler with appropriate @AliasFor declarations: [payloadType]
+2026-12-07T11:36:22.583+01:00  WARN 24856 --- [beneficiary-service] [           main] o.s.c.annotation.AnnotationTypeMapping   : Support for convention-based annotation attribute overrides is deprecated and will be removed in Spring Framework 6.2. Please annotate the following attributes in @org.axonframework.eventhandling.EventHandler with appropriate @AliasFor declarations: [payloadType]
+2026-12-07T11:36:28.302+01:00  INFO 24856 --- [beneficiary-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T11:36:29.337+01:00  INFO 24856 --- [beneficiary-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1003 ms. Found 1 JPA repository interface.
+2026-12-07T11:36:30.873+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a40750dd-a35c-3c16-8840-087305581429
+2026-12-07T11:36:35.327+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$LoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$LoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-12-07T11:36:35.334+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.loadbalancer.config.BlockingLoadBalancerClientAutoConfiguration' of type [org.springframework.cloud.loadbalancer.config.BlockingLoadBalancerClientAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.337+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.loadbalancer.config.LoadBalancerAutoConfiguration' of type [org.springframework.cloud.loadbalancer.config.LoadBalancerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.363+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.367+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.373+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$622/0x000002b44743fa18] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.377+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.416+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.cloud.loadbalancer-org.springframework.cloud.client.loadbalancer.LoadBalancerClientsProperties' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerClientsProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.448+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'default.org.springframework.cloud.loadbalancer.config.LoadBalancerAutoConfiguration.LoadBalancerClientSpecification' of type [org.springframework.cloud.loadbalancer.annotation.LoadBalancerClientSpecification] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.450+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'default.org.springframework.cloud.loadbalancer.config.BlockingLoadBalancerClientAutoConfiguration.LoadBalancerClientSpecification' of type [org.springframework.cloud.loadbalancer.annotation.LoadBalancerClientSpecification] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.456+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'default.org.springframework.cloud.netflix.eureka.loadbalancer.LoadBalancerEurekaAutoConfiguration.LoadBalancerClientSpecification' of type [org.springframework.cloud.loadbalancer.annotation.LoadBalancerClientSpecification] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.459+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientFactory' of type [org.springframework.cloud.loadbalancer.support.LoadBalancerClientFactory] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.483+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'blockingLoadBalancerClient' of type [org.springframework.cloud.loadbalancer.blocking.client.BlockingLoadBalancerClient] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.519+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerServiceInstanceCookieTransformer' of type [org.springframework.cloud.loadbalancer.core.LoadBalancerServiceInstanceCookieTransformer] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.526+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'xForwarderHeadersTransformer' of type [org.springframework.cloud.loadbalancer.blocking.XForwardedHeadersTransformer] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.528+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.531+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerRequestFactory' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerRequestFactory] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:35.534+01:00  WARN 24856 --- [beneficiary-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-12-07T11:36:38.410+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-07T11:36:38.459+01:00  INFO 24856 --- [beneficiary-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T11:36:38.462+01:00  INFO 24856 --- [beneficiary-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-12-07T11:36:38.865+01:00  INFO 24856 --- [beneficiary-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-07T11:36:38.871+01:00  INFO 24856 --- [beneficiary-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 17195 ms
+2026-12-07T11:36:39.819+01:00  INFO 24856 --- [beneficiary-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T11:36:41.431+01:00  INFO 24856 --- [beneficiary-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:beneficiarydb user=SA
+2026-12-07T11:36:41.435+01:00  INFO 24856 --- [beneficiary-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T11:36:41.466+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:beneficiarydb'
+2026-12-07T11:36:43.688+01:00  INFO 24856 --- [beneficiary-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T11:36:44.080+01:00  INFO 24856 --- [beneficiary-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-12-07T11:36:44.210+01:00  INFO 24856 --- [beneficiary-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T11:36:45.051+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T11:36:50.723+01:00  INFO 24856 --- [beneficiary-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table association_value_entry (
+        id bigint not null,
+        association_key varchar(255) not null,
+        association_value varchar(255),
+        saga_id varchar(255) not null,
+        saga_type varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table beneficiaries (
+        id varchar(255) not null,
+        nom varchar(255),
+        prenom varchar(255),
+        rib varchar(255),
+        type_personne varchar(255) check (type_personne in ('PHYSIQUE','MORALE')),
+        primary key (id)
+    )
+Hibernate: 
+    create table dead_letter_entry (
+        dead_letter_id varchar(255) not null,
+        cause_message varchar(1023),
+        cause_type varchar(255),
+        diagnostics blob,
+        enqueued_at timestamp(6) with time zone not null,
+        last_touched timestamp(6) with time zone,
+        aggregate_identifier varchar(255),
+        event_identifier varchar(255) not null,
+        message_type varchar(255) not null,
+        meta_data blob,
+        payload blob not null,
+        payload_revision varchar(255),
+        payload_type varchar(255) not null,
+        sequence_number bigint,
+        time_stamp varchar(255) not null,
+        token blob,
+        token_type varchar(255),
+        type varchar(255),
+        processing_group varchar(255) not null,
+        processing_started timestamp(6) with time zone,
+        sequence_identifier varchar(255) not null,
+        sequence_index bigint not null,
+        primary key (dead_letter_id)
+    )
+Hibernate: 
+    create table saga_entry (
+        saga_id varchar(255) not null,
+        revision varchar(255),
+        saga_type varchar(255),
+        serialized_saga blob,
+        primary key (saga_id)
+    )
+Hibernate: 
+    create table token_entry (
+        processor_name varchar(255) not null,
+        segment integer not null,
+        owner varchar(255),
+        timestamp varchar(255) not null,
+        token blob,
+        token_type varchar(255),
+        primary key (processor_name, segment)
+    )
+Hibernate: 
+    create index IDXk45eqnxkgd8hpdn6xixn8sgft 
+       on association_value_entry (saga_type, association_key, association_value)
+Hibernate: 
+    create index IDXgv5k1v2mh6frxuy5c0hgbau94 
+       on association_value_entry (saga_id, saga_type)
+Hibernate: 
+    create index IDXe67wcx5fiq9hl4y4qkhlcj9cg 
+       on dead_letter_entry (processing_group)
+Hibernate: 
+    create index IDXrwucpgs6sn93ldgoeh2q9k6bn 
+       on dead_letter_entry (processing_group, sequence_identifier)
+Hibernate: 
+    alter table if exists dead_letter_entry 
+       drop constraint if exists UKhlr8io86j74qy298xf720n16v
+Hibernate: 
+    alter table if exists dead_letter_entry 
+       add constraint UKhlr8io86j74qy298xf720n16v unique (processing_group, sequence_identifier, sequence_index)
+Hibernate: 
+    create sequence association_value_entry_seq start with 1 increment by 50
+2026-12-07T11:36:51.136+01:00  INFO 24856 --- [beneficiary-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T11:36:53.565+01:00  INFO 24856 --- [beneficiary-service] [           main] o.a.config.AxonIQConsoleModule           : 
+################################################################################################
+## You have not configured AxonIQ Console. AxonIQ Console provides out-of-the box monitoring  ##
+## and management capabilities for your Axon Application, starting with it is free.           ##
+## Visit https://console.axoniq.io for more information!                                      ##
+## Suppress this message by setting system property disable-axoniq-console-message to true.   ##
+################################################################################################
+
+2026-12-07T11:37:01.677+01:00  WARN 24856 --- [beneficiary-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07T11:37:07.016+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-07T11:37:07.137+01:00  INFO 24856 --- [beneficiary-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-07T11:37:08.974+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-07T11:37:09.171+01:00  WARN 24856 --- [beneficiary-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-07T11:37:09.406+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-07T11:37:09.679+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-07T11:37:09.693+01:00  INFO 24856 --- [beneficiary-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T11:37:09.804+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-07T11:37:09.805+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-07T11:37:09.805+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-07T11:37:09.806+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-07T11:37:09.806+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-07T11:37:09.807+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-07T11:37:09.808+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-07T11:37:11.475+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-07T11:37:11.483+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-07T11:37:11.488+01:00  INFO 24856 --- [beneficiary-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-07T11:37:11.499+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796639831497 with initial instances count: 4
+2026-12-07T11:37:11.505+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application BENEFICIARY-SERVICE with eureka with status UP
+2026-12-07T11:37:11.506+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796639831506, current=UP, previous=STARTING]
+2026-12-07T11:37:11.513+01:00  INFO 24856 --- [beneficiary-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BENEFICIARY-SERVICE/localhost:beneficiary-service:8081: registering service...
+2026-12-07T11:37:11.527+01:00  INFO 24856 --- [beneficiary-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application BENEFICIARY-SERVICE with eureka with status DOWN
+2026-12-07T11:37:11.527+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796639831527, current=DOWN, previous=UP]
+2026-12-07T11:37:11.527+01:00  WARN 24856 --- [beneficiary-service] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-12-07T11:37:11.542+01:00  INFO 24856 --- [beneficiary-service] [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T11:37:11.564+01:00  INFO 24856 --- [beneficiary-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-07T11:37:11.584+01:00  INFO 24856 --- [beneficiary-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-07T11:37:11.588+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-07T11:37:11.642+01:00  INFO 24856 --- [beneficiary-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BENEFICIARY-SERVICE/localhost:beneficiary-service:8081 - registration status: 204
+2026-12-07T11:37:11.642+01:00  INFO 24856 --- [beneficiary-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BENEFICIARY-SERVICE/localhost:beneficiary-service:8081: registering service...
+2026-12-07T11:37:11.652+01:00  INFO 24856 --- [beneficiary-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BENEFICIARY-SERVICE/localhost:beneficiary-service:8081 - registration status: 204
+2026-12-07T11:37:11.657+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-07T11:37:11.664+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_BENEFICIARY-SERVICE/localhost:beneficiary-service:8081 - deregister  status: 200
+2026-12-07T11:37:11.678+01:00  INFO 24856 --- [beneficiary-service] [           main] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-07T11:37:11.731+01:00  INFO 24856 --- [beneficiary-service] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-07T11:37:11.823+01:00 ERROR 24856 --- [beneficiary-service] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+

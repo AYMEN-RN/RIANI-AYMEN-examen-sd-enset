@@ -1,6 +1,7 @@
 package net.enset.exam.beneficiaryservice.command;
 
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import net.enset.exam.beneficiaryservice.coreapi.BeneficiaryRequest;
 import net.enset.exam.beneficiaryservice.coreapi.CreateBeneficiaryCommand;
 import org.axonframework.commandhandling.gateway.CommandGateway;
@@ -15,6 +16,7 @@ import java.util.UUID;
 @RestController
 @RequestMapping("/commands")
 @RequiredArgsConstructor
+@Slf4j
 public class BeneficiaryCommandController {
 
     private final CommandGateway commandGateway;
@@ -22,12 +24,24 @@ public class BeneficiaryCommandController {
     @PostMapping("/beneficiaries")
     public ResponseEntity<String> create(@RequestBody BeneficiaryRequest request) {
         String id = UUID.randomUUID().toString();
-        commandGateway.sendAndWait(new CreateBeneficiaryCommand(
+        if (request.getNom() == null || request.getNom().isBlank()
+                || request.getPrenom() == null || request.getPrenom().isBlank()
+                || request.getRib() == null || !request.getRib().matches("[0-9]{24}")
+                || request.getTypePersonne() == null) {
+            return ResponseEntity.badRequest().body("Nom, prenom, RIB de 24 chiffres et typePersonne requis");
+        }
+        log.info("POST /commands/beneficiaries -> generated id={}", id);
+
+        CreateBeneficiaryCommand command = new CreateBeneficiaryCommand(
                 id,
                 request.getNom(),
                 request.getPrenom(),
                 request.getRib(),
-                request.getTypePersonne()));
+                request.getTypePersonne());
+
+        commandGateway.sendAndWait(command);
+        log.info("CreateBeneficiaryCommand [{}] handled successfully", id);
+
         return ResponseEntity.ok(id);
     }
 }

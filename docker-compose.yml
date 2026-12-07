@@ -2,6 +2,10 @@ services:
   axon-server:
     image: axoniq/axonserver:latest-jdk-17
     container_name: axon-server
+    hostname: axon-server
+    environment:
+      AXONIQ_AXONSERVER_AUTOCLUSTER_FIRST: axon-server
+      AXONIQ_AXONSERVER_AUTOCLUSTER_CONTEXTS: default
     ports:
       - "8024:8024"
       - "8124:8124"
